@@ -1,7 +1,7 @@
 # esp32-where-i-am
 ESP32-CAM board with the NEO-6M GPS antena integrated. Kalman filter serves to smooth the data, as the antena noise itself is quite substantial even in still mode.
 Fully autonomous system that does not require wired connection and Internet. Once the ESP32 connects to a wifi it is possible to monitor the GPS data offline by locally assigned IP.
-
+![demo assembly](https://github.com/DmaslovDataProg/esp32-where-i-am/blob/main/demoAssembly.jpg)
 
 - How to launch this code for just reading the output data on serial output from Ardruino:
 1) Import mainCode.ino file to Ardruino IDE and upload code to the ESP32-CAM. Insert your wifi credentials
