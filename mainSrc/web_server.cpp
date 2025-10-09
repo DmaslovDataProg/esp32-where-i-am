@@ -1,7 +1,8 @@
 #include "web_server.h"
 // a lot of lines, but for visuals it is important
-const char* ssid = "YOUR_SSID";
-const char* password = "YOUR_PASSWORD";
+// insert below your wifi credentials
+const char* ssid = "***";
+const char* password = "***";
 WebServer webServer(80);
 
 float currentLat = 0.0, currentLon = 0.0;

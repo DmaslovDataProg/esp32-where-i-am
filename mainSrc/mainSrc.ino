@@ -11,8 +11,9 @@
  *  - GPS VCC -> 5V (as per module) ; GPS GND -> ESP32 GND
  *
  * Access:
- *  - http://<esp_ip>/      -> HTML page (auto refresh)
- *  - http://<esp_ip>/json  -> JSON with latest raw & filtered data
+ *  below I insert IP that was attributed by the router and ESP32
+ *  - http://192.168.1.101/      -> HTML page (auto refresh)
+ *  - http://192.168.1.101/json  -> JSON with latest raw & filtered data
  *
  * Author: Dmytro Maslov, Porto, Portugal
  */

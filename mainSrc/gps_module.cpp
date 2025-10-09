@@ -4,7 +4,8 @@
 HardwareSerial SerialGPS(1);  // Use UART1
 
 void GPSModule::begin() {
-  SerialGPS.begin(9600, SERIAL_8N1, 12, 13);  // RX=12, TX=13 (example)
+  // TX and RX pins, this baudrate is for the specific NEO GPS board, check main for details
+  SerialGPS.begin(115200, SERIAL_8N1, 12, 13);  
 }
 
 void GPSModule::update() {
